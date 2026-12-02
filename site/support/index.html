@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Asklet setup and privacy support.">
+  <title>Support - Asklet</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="../" aria-label="Asklet home">Asklet</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../privacy/">Privacy</a>
+        <a href="../support/" aria-current="page">Support</a>
+        <a href="../zh-hans/support/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <p class="eyebrow">Support</p>
+        <h1>Get help with Asklet.</h1>
+        <p class="lede">
+          Setup questions, API Key issues, accessibility reports, privacy requests,
+          and problems with an AI answer all start here.
+        </p>
+      </section>
+
+      <section class="content-card">
+        <h2>Contact support</h2>
+        <p>
+          The support address is not printed on this page to reduce automated spam.
+          Complete the form below and Asklet will open an editable draft in your email app.
+          This page does not submit or store the form contents itself.
+        </p>
+        <p class="notice">
+          <strong>Privacy:</strong> Never include your DeepSeek API Key, password, or unrelated
+          personal information. For an answer issue, include only the smallest useful excerpt.
+        </p>
+
+        <form class="contact-form" data-support-form>
+          <div class="form-row">
+            <div class="field">
+              <label for="topic">Topic</label>
+              <select id="topic" name="topic" required>
+                <option value="Setup">Setup</option>
+                <option value="API Key">API Key</option>
+                <option value="AI answer report">AI answer report</option>
+                <option value="Privacy request">Privacy request</option>
+                <option value="Accessibility">Accessibility</option>
+                <option value="Bug report">Bug report</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="platform">Platform</label>
+              <select id="platform" name="platform" required>
+                <option value="Apple Watch">Apple Watch</option>
+                <option value="iPhone">iPhone</option>
+                <option value="iPhone and Apple Watch">iPhone and Apple Watch</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="version">Asklet / system version</label>
+            <input id="version" name="version" type="text" placeholder="Example: Asklet 1.0, watchOS 11.2">
+          </div>
+
+          <div class="field">
+            <label for="message">What happened?</label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              maxlength="2500"
+              placeholder="Describe the issue and the steps that reproduce it."
+            ></textarea>
+          </div>
+
+          <div class="submit-row">
+            <button class="primary-button" type="submit">Open email draft</button>
+            <a class="secondary-link" href="../privacy/">Read the privacy policy</a>
+          </div>
+        </form>
+      </section>
+
+      <section class="content-card">
+        <h2>Frequently asked questions</h2>
+        <h3>Why does Asklet need a DeepSeek API Key?</h3>
+        <p>
+          Asklet is a bring-your-own-key client. You create the DeepSeek account and API Key,
+          and DeepSeek bills your account directly. Asklet does not sell AI credits.
+        </p>
+
+        <h3>The Watch app says the key is missing</h3>
+        <p>
+          Open Asklet on the paired iPhone, save a valid DeepSeek API Key, keep both devices
+          nearby, and open the Watch app once after synchronization.
+        </p>
+
+        <h3>How do I remove my API Key?</h3>
+        <p>
+          Open Asklet on iPhone and use the API Key or connection controls. Asklet removes the
+          Keychain item and sends the removal to Apple Watch.
+        </p>
+
+        <h3>How do I withdraw AI data consent?</h3>
+        <p>
+          On Apple Watch, open Asklet Settings → AI &amp; Privacy and turn off automatic sending.
+          New questions remain unsent until you agree again.
+        </p>
+
+        <h3>How do I report an unsafe or incorrect answer?</h3>
+        <p>
+          Choose “AI answer report” above. Include a short excerpt and why it is problematic.
+          Do not include secrets or an entire private conversation.
+        </p>
+
+        <h3>Where are my conversations stored?</h3>
+        <p>
+          Asklet keeps conversations only for the current app session. Restarting the app starts
+          a new conversation. Requests are otherwise processed by DeepSeek as described in the
+          privacy policy.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Asklet · Independent third-party client</span>
+      <div class="footer-links">
+        <a href="../privacy/">Privacy</a>
+        <a href="../support/">Support</a>
+        <a href="../zh-hans/support/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

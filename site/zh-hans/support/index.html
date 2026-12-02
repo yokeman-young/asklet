@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Asklet 设置与隐私支持。">
+  <title>支持 - Asklet</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="../" aria-label="Asklet 首页">Asklet</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="../../support/" lang="en" hreflang="en">English</a>
+        <a href="../privacy/">隐私</a>
+        <a href="./" aria-current="page">支持</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <p class="eyebrow">支持</p>
+        <h1>获取 Asklet 帮助。</h1>
+        <p class="lede">
+          初始设置、API Key、无障碍反馈、隐私请求，以及 AI 回答问题，都可以从这里开始。
+        </p>
+      </section>
+
+      <section class="content-card">
+        <h2>联系支持</h2>
+        <p>
+          为降低自动爬虫骚扰，本页不直接显示支持邮箱。填写下面的表单后，
+          Asklet 会在你的邮件应用中生成一封可编辑草稿；网页本身不会提交或保存表单内容。
+        </p>
+        <p class="notice">
+          <strong>隐私提醒：</strong>请勿填写 DeepSeek API Key、密码或无关的个人信息。
+          举报回答时，只提供最小的必要摘录。
+        </p>
+
+        <form class="contact-form" data-support-form>
+          <div class="form-row">
+            <div class="field">
+              <label for="topic">问题类型</label>
+              <select id="topic" name="topic" required>
+                <option value="设置">初始设置</option>
+                <option value="API Key">API Key</option>
+                <option value="AI 回答举报">AI 回答举报</option>
+                <option value="隐私请求">隐私请求</option>
+                <option value="无障碍">无障碍</option>
+                <option value="Bug 反馈">Bug 反馈</option>
+                <option value="其他">其他</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="platform">平台</label>
+              <select id="platform" name="platform" required>
+                <option value="Apple Watch">Apple Watch</option>
+                <option value="iPhone">iPhone</option>
+                <option value="iPhone 与 Apple Watch">iPhone 与 Apple Watch</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="version">Asklet / 系统版本</label>
+            <input id="version" name="version" type="text" placeholder="例如：1.0 / watchOS 11.2">
+          </div>
+
+          <div class="field">
+            <label for="message">发生了什么？</label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              maxlength="2500"
+              placeholder="请描述问题以及复现步骤。"
+            ></textarea>
+          </div>
+
+          <div class="submit-row">
+            <button class="primary-button" type="submit">打开邮件草稿</button>
+            <a class="secondary-link" href="../privacy/">阅读隐私政策</a>
+          </div>
+        </form>
+      </section>
+
+      <section class="content-card">
+        <h2>常见问题</h2>
+        <h3>为什么需要 DeepSeek API Key？</h3>
+        <p>
+          Asklet 是 BYOK 客户端。你创建自己的 DeepSeek 账户与 API Key，
+          DeepSeek 直接向你的账户计费。Asklet 不销售 AI 额度。
+        </p>
+
+        <h3>手表提示缺少 Key</h3>
+        <p>
+          打开配对的 iPhone 上的 Asklet，保存有效的 DeepSeek API Key；
+          保持两台设备在附近，然后打开一次手表应用等待同步。
+        </p>
+
+        <h3>如何删除 API Key？</h3>
+        <p>
+          在 iPhone 的 Asklet 中使用 API Key 或连接控制。应用会删除 Keychain 项，
+          并将删除操作同步到 Apple Watch。
+        </p>
+
+        <h3>如何撤回 AI 数据同意？</h3>
+        <p>
+          在 Apple Watch 打开 Asklet 的“设置 → AI 与隐私”，关闭自动发送。
+          在你重新同意前，新问题不会发送。
+        </p>
+
+        <h3>如何举报不安全或错误的回答？</h3>
+        <p>
+          在上方选择“AI 回答举报”，提供简短摘录并说明问题。
+          请不要附带机密信息或完整私人对话。
+        </p>
+
+        <h3>对话保存在哪里？</h3>
+        <p>
+          Asklet 仅在本次应用运行期间保留对话。重新启动应用会开始新对话。
+          其他请求处理与保留规则请参阅隐私政策。
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Asklet · 独立第三方客户端</span>
+      <div class="footer-links">
+        <a href="../../support/" lang="en" hreflang="en">English</a>
+        <a href="../privacy/">隐私</a>
+        <a href="./">支持</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
